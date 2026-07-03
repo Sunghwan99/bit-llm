@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>BIT-LLM | ICML 2026</title>
+  <meta name="description" content="Official project page for BIT-LLM, an ICML 2026 paper on brain instruction-tuned LLMs for fMRI-to-text decoding." />
+  <meta property="og:title" content="BIT-LLM | ICML 2026" />
+  <meta property="og:description" content="Brain Instruction-Tuned LLM with Persistent Cross-Attention for fMRI-to-Text Decoding." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://sunghwan99.github.io/bit-llm/" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary navigation">
+      <a class="brand" href="#top">
+        <span class="brand-mark" aria-hidden="true">B</span>
+        <span>BIT-LLM</span>
+      </a>
+      <div class="nav-links">
+        <a href="#overview">Overview</a>
+        <a href="#team">Team</a>
+        <a href="#resources">Resources</a>
+        <a href="#citation">Citation</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="kicker">ICML 2026 Poster Presentation</p>
+        <h1>BIT-LLM</h1>
+        <p class="subtitle">Brain Instruction-Tuned LLM with Persistent Cross-Attention for fMRI-to-Text Decoding</p>
+        <p class="summary">
+          A project page for the BIT-LLM research team, collecting the paper, poster, code release status,
+          author profiles, and citation information for ICML visitors.
+        </p>
+        <div class="actions">
+          <a class="button primary" href="#resources">Paper materials</a>
+          <a class="button" href="#team">Meet the team</a>
+          <a class="button" href="mailto:sunghwan135@gmail.com">Contact</a>
+        </div>
+      </div>
+
+      <aside class="method-panel" aria-label="BIT-LLM method summary">
+        <div class="panel-heading">
+          <span>Method Snapshot</span>
+          <strong>fMRI to text with persistent cross-attention</strong>
+        </div>
+        <div class="pipeline">
+          <div class="pipeline-step">
+            <span class="step-index">01</span>
+            <h2>Brain tokens</h2>
+            <p>fMRI-derived neural representations encode visual and semantic evidence.</p>
+          </div>
+          <div class="pipeline-link" aria-hidden="true"></div>
+          <div class="pipeline-step highlighted">
+            <span class="step-index">02</span>
+            <h2>Persistent attention</h2>
+            <p>Cross-attention keeps neural conditioning available during autoregressive decoding.</p>
+          </div>
+          <div class="pipeline-link" aria-hidden="true"></div>
+          <div class="pipeline-step">
+            <span class="step-index">03</span>
+            <h2>Language output</h2>
+            <p>Instruction-tuned generation is evaluated with neural-signal dependence diagnostics.</p>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="overview" class="section split-section">
+      <div class="section-title">
+        <p class="kicker">Overview</p>
+        <h2>Project focus</h2>
+      </div>
+      <div class="section-body">
+        <p>
+          BIT-LLM studies how autoregressive language models can be conditioned on measured brain activity, and how to
+          diagnose whether generated language depends on neural signal rather than language priors alone.
+        </p>
+        <div class="focus-grid">
+          <article>
+            <h3>Modeling</h3>
+            <p>Brain-conditioned language generation with persistent cross-attention over fMRI-derived tokens.</p>
+          </article>
+          <article>
+            <h3>Instruction tuning</h3>
+            <p>Task-facing decoding for captioning, question answering, and text generation from brain signals.</p>
+          </article>
+          <article>
+            <h3>Diagnostics</h3>
+            <p>Retrieval, perturbation, and virtual-lesion tests for neural-signal dependence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="team" class="section split-section">
+      <div class="section-title">
+        <p class="kicker">Team</p>
+        <h2>Authors and links</h2>
+      </div>
+      <div class="section-body">
+        <div class="team-grid">
+          <article class="person-card lead">
+            <div class="avatar" aria-hidden="true">SL</div>
+            <div>
+              <h3>Sunghwan Lee</h3>
+              <p>Korea University</p>
+              <p>First author · fMRI-to-text decoding, multimodal LLMs, neural-signal diagnostics</p>
+              <div class="link-row">
+                <a href="https://www.linkedin.com/in/sunghwan-lee-a08aa0203/">LinkedIn</a>
+                <a href="https://github.com/Sunghwan99">GitHub</a>
+                <a href="https://sunghwan99.github.io/files/Sunghwan_Lee_CV.pdf">CV</a>
+                <a href="mailto:sunghwan135@gmail.com">Email</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">JK</div>
+            <div>
+              <h3>Jihun Kim</h3>
+              <p>Korea University</p>
+              <p>Co-author</p>
+              <div class="link-row">
+                <span>LinkedIn coming soon</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">CL</div>
+            <div>
+              <h3>Chae Lynn Kim</h3>
+              <p>Korea University</p>
+              <p>Co-author</p>
+              <div class="link-row">
+                <a href="https://www.linkedin.com/in/lynn-kim-a21bba2ba/">LinkedIn</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">JP</div>
+            <div>
+              <h3>Ji Yun Park</h3>
+              <p>Korea University</p>
+              <p>Co-author</p>
+              <div class="link-row">
+                <span>Links coming soon</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="person-card">
+            <div class="avatar" aria-hidden="true">JL</div>
+            <div>
+              <h3>Jong-Hwan Lee</h3>
+              <p>Korea University</p>
+              <p>Advisor · Corresponding author</p>
+              <div class="link-row">
+                <span>Links coming soon</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="resources" class="section split-section">
+      <div class="section-title">
+        <p class="kicker">Resources</p>
+        <h2>Paper desk</h2>
+      </div>
+      <div class="section-body resource-grid">
+        <article class="resource-card">
+          <h3>Paper</h3>
+          <p>Proceedings, OpenReview, or arXiv link will be added when public.</p>
+          <span class="status-pill">Coming soon</span>
+        </article>
+        <article class="resource-card">
+          <h3>Poster</h3>
+          <p>Poster PDF for ICML visitors and QR scans.</p>
+          <span class="status-pill">Coming soon</span>
+        </article>
+        <article class="resource-card">
+          <h3>Code</h3>
+          <p>Public implementation and evaluation scripts will be linked after release.</p>
+          <span class="status-pill">Coming soon</span>
+        </article>
+        <article class="resource-card">
+          <h3>Contact</h3>
+          <p>Questions about BIT-LLM, poster discussion, or collaboration.</p>
+          <a class="button compact" href="mailto:sunghwan135@gmail.com">Email first author</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="citation" class="section split-section">
+      <div class="section-title">
+        <p class="kicker">Citation</p>
+        <h2>BibTeX</h2>
+      </div>
+      <div class="section-body">
+        <pre class="citation"><code>@inproceedings{lee2026bitllm,
+  title={BIT-LLM: Brain Instruction-Tuned LLM with Persistent Cross-Attention for fMRI-to-Text Decoding},
+  author={Lee, Sunghwan and Kim, Jihun and Kim, Chae Lynn and Park, Ji Yun and Lee, Jong-Hwan},
+  booktitle={International Conference on Machine Learning},
+  year={2026}
+}</code></pre>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>BIT-LLM Research Team · Korea University · <a href="https://sunghwan99.github.io/">Sunghwan Lee homepage</a></p>
+  </footer>
+</body>
+</html>
